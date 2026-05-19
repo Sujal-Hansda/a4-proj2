@@ -1,0 +1,71 @@
+.card
+{
+  min-height: 600px;
+  /* background-color: lightblue; */
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(5,1fr);
+  grid-template-rows: repeat(7,1fr);
+  grid-template-areas: 
+  ". . d . ."
+  ". b d e ."
+  "a b d e g"
+  "a c d e g"
+  "a c d f g"
+  ". c d f ."
+  ". . d . ."
+  ;
+  
+  gap: 10px;
+  padding-top: 80px;
+}
+.card img
+{
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  border-radius: 25px;
+}
+.a
+{
+  grid-area: a;
+  /* background-color: crimson; */
+  border-radius:25px;
+
+} 
+.b
+{
+  grid-area: b;
+/* background-color: lightseagreen; */
+border-radius:25px;
+}
+.c
+{
+  grid-area: c;
+/* background-color: pink; */
+border-radius:25px;
+}
+.d
+{
+  grid-area: d;
+/* background-color: lemonchiffon; */
+border-radius:25px;
+}
+.e
+{
+  grid-area: e;
+/* background-color: royalblue; */
+border-radius:25px;
+}
+.f
+{
+  grid-area: f;
+/* background-color: turquoise; */
+border-radius:25px;
+}
+.g
+{
+  grid-area: g;
+/* background-color: mediumpurple; */
+border-radius:25px;
+}
